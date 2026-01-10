@@ -34,7 +34,7 @@ const registerSchema = new mongoose.Schema(
       }
     }
   },
-  {timestamps: true}
+  { timestamps: true }
 )
 
 const registered_user = mongoose.model("togetherapp", registerSchema)
